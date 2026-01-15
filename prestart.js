@@ -112,7 +112,7 @@ ig.module("save-descriptions")
 
                 var submit_button = ig.dom.html('<button type="button">' + ig.lang.get("sc.gui.menu.description-menu.confirm") + "</button>"); 
                 screen_1_user_div.append(submit_button); 
-                cancel_button = ig.dom.html('<button type="button">' + ig.lang.get("sc.gui.menu.description-menu.cancel") + "</button>");
+                var cancel_button = ig.dom.html('<button type="button">' + ig.lang.get("sc.gui.menu.description-menu.cancel") + "</button>");
                 screen_1_user_div.append(cancel_button); 
                 form.append(screen_1_user_div); 
 
@@ -152,14 +152,15 @@ ig.module("save-descriptions")
                 
                 var input_css = {
                     "width": "425px",
-                    "margin": "10px",
+                    "margin": "12px",
                     "padding": "5px 8px",
                     "font-size": "15px"
                 }
                 descriptionInput.css(input_css);
 
                 var button_css = {
-                    "font-family": "CrossCode"
+                    "font-family": "CrossCode",
+                    "padding": "6px 14px 8px"
                 }
                 submit_button.css(button_css);
                 cancel_button.css(button_css);
