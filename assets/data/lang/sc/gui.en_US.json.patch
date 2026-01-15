@@ -1,0 +1,56 @@
+[{
+    "type": "ENTER",
+    "index": ["labels", "menu", "hotkeys"]
+}, 
+{
+    "type": "INIT_KEY",
+    "index": "editDescription",
+    "content": "Edit Description"
+}, 
+{
+    "type": "EXIT",
+    "count": 1
+},
+{
+    "type": "ENTER",
+    "index": ["save-menu"]
+},
+{
+    "type": "SET_KEY",
+    "index": "description-info-title",
+    "content": "Editing a save description"
+},
+{
+    "type": "SET_KEY",
+    "index": "description-info-content",
+    "content": "Hover over a slot (except the auto save slot and the new save file slot) and press \\i[help4] to edit its description."
+},
+{
+    "type": "INIT_KEY",
+    "index": "no-description",
+    "content": "No description"
+}, 
+{
+    "type": "INIT_KEY",
+    "index": "new-save-description",
+    "content": "New save"
+}, 
+{
+    "type": "INIT_KEY",
+    "index": "autosave-description",
+    "content": "Autosave"
+}, 
+{
+    "type": "EXIT",
+    "count": 1
+},
+{
+    "type": "INIT_KEY",
+    "index": "description-menu",
+    "content": {
+        "title": "Edit Description",
+        "input-placeholder": "Description",
+        "confirm": "Save",
+        "cancel": "Cancel"
+    }
+}]
